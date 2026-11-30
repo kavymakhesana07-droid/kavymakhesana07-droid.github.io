@@ -48,7 +48,7 @@
     </p>
     <p class="hero-desc reveal delay-3">
       CCST Networking Certified · ISC2 Candidate · 3rd Year B.Tech Cyber Security<br>
-      Building production-grade AI-powered network anomaly detection systems.
+      Building NOC/SOC automation, enterprise network labs, and AI anomaly detection systems.
     </p>
     <div class="hero-badges reveal delay-4">
       <span class="badge">CCST Networking</span>
@@ -348,6 +348,71 @@
 <section class="section alt" id="projects">
   <div class="container">
     <h2 class="section-title reveal">Featured Projects</h2>
+
+    <!-- NETSENTINEL NOC/SOC COMMAND CENTER -->
+    <div class="project-card flagship reveal">
+      <div class="project-header">
+        <div>
+          <span class="status-badge done">✅ Released v1.0.0 · CI Passing</span>
+          <h3>NetSentinel — Autonomous NOC/SOC Command Center</h3>
+        </div>
+        <a href="https://github.com/kavymakhesana07-droid/netsentinel-noc-soc" target="_blank" rel="noopener" class="repo-link">
+          View Repo →
+        </a>
+      </div>
+
+      <p class="project-desc">
+        Unified Network Operations (NOC) and Security Operations (SOC) command center built with Python,
+        FastAPI, NetworkX, and an interactive SVG/Web UI + Rich CLI. Simulates L2–L7 packet traversal,
+        automates OSI incident root-cause triage with post-fix verification, runs STRIDE &amp; cryptographic
+        posture audits, and correlates phishing/EDR logs into MITRE ATT&amp;CK kill chains.
+      </p>
+
+      <div class="arch-flow">
+        <div class="arch-node">Topology Graph<br><small>LAN · IPsec · AWS VPC</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">OSI Triage<br><small>L2 Trunk · ACL · DNS/DHCP</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">STRIDE &amp; Crypto<br><small>IOS · TLS · SG Audit</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">SOC Forensics<br><small>SPF/DMARC · MITRE ATT&amp;CK</small></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-node">Web UI &amp; CLI<br><small>Executive Reports</small></div>
+      </div>
+
+      <div class="project-highlights">
+        <div class="highlight">
+          <strong>L2–L7 Packet &amp; Triage Engine</strong>
+          <p>Simulates hop-by-hop packet traversal across 802.1Q trunks, IPsec tunnels, Cisco IOS ACLs, and AWS Security Groups; verifies auto-remediation on cloned topologies.</p>
+        </div>
+        <div class="highlight">
+          <strong>STRIDE &amp; Cryptography Audit</strong>
+          <p>Detects plaintext protocols (Telnet, SNMPv2c, SMBv1), weak suites (3DES, MD5, DH2, TLS 1.0), Cisco IOS hardening gaps, 0.0.0.0/0 AWS rules, and graph SPOFs.</p>
+        </div>
+        <div class="highlight">
+          <strong>Phishing &amp; Kill-Chain Forensics</strong>
+          <p>Evaluates SPF/DKIM/DMARC alignment, Reply-To spoofing, and lookalike URLs; correlates DNS, C2 beacons, and lateral SMB events into MITRE ATT&amp;CK timelines.</p>
+        </div>
+        <div class="highlight">
+          <strong>Command Center &amp; CI</strong>
+          <p>Interactive dark-mode SVG topology dashboard, custom phishing/log lab, Typer + Rich CLI, and automated Markdown executive reports backed by pytest, ruff, and mypy CI.</p>
+        </div>
+      </div>
+
+      <div class="tech-stack">
+        <span class="tech">Python</span>
+        <span class="tech">FastAPI</span>
+        <span class="tech">NetworkX</span>
+        <span class="tech">Pydantic</span>
+        <span class="tech">STRIDE</span>
+        <span class="tech">MITRE ATT&amp;CK</span>
+        <span class="tech">Cryptography Audit</span>
+        <span class="tech">Cisco IOS</span>
+        <span class="tech">AWS Security Groups</span>
+        <span class="tech">Typer &amp; Rich</span>
+        <span class="tech">GitHub Actions</span>
+      </div>
+    </div>
 
     <!-- CAMPUS NETWORK LAB -->
     <div class="project-card flagship reveal">
